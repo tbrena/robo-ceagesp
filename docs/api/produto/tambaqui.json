@@ -4,10 +4,10 @@
  "categoria": "PESCADOS",
  "moeda": "BRL",
  "observacao": "Precos de venda no atacado, em R$ por unidade indicada. 'comum' e o valor mais praticado. Levantamento proprio a partir dos boletins publicos da CEAGESP; nao e publicacao oficial.",
- "atualizado_em": "2026-11-28T00:13:25-03:00",
+ "atualizado_em": "2026-11-30T19:13:46-03:00",
  "produto": "TAMBAQUI",
  "produto_id": "tambaqui",
- "total": 82,
+ "total": 83,
  "dados": [
   {
    "data": "2026-01-07",
@@ -664,6 +664,14 @@
    "menor": 11.5,
    "comum": 12.08,
    "maior": 12.67
+  },
+  {
+   "data": "2026-11-30",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 11.01,
+   "comum": 11.63,
+   "maior": 12.25
   }
  ]
 }

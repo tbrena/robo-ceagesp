@@ -4,10 +4,10 @@
  "categoria": "PESCADOS",
  "moeda": "BRL",
  "observacao": "Precos de venda no atacado, em R$ por unidade indicada. 'comum' e o valor mais praticado. Levantamento proprio a partir dos boletins publicos da CEAGESP; nao e publicacao oficial.",
- "atualizado_em": "2026-11-28T00:13:25-03:00",
+ "atualizado_em": "2026-11-30T19:13:46-03:00",
  "produto": "PINTADO",
  "produto_id": "pintado",
- "total": 66,
+ "total": 67,
  "dados": [
   {
    "data": "2026-01-07",
@@ -536,6 +536,14 @@
    "menor": 24.5,
    "comum": 25.5,
    "maior": 26.5
+  },
+  {
+   "data": "2026-11-30",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 23.09,
+   "comum": 24.09,
+   "maior": 25.08
   }
  ]
 }
