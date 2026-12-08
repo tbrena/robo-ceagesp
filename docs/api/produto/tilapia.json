@@ -4,10 +4,10 @@
  "categoria": "PESCADOS",
  "moeda": "BRL",
  "observacao": "Precos de venda no atacado, em R$ por unidade indicada. 'comum' e o valor mais praticado. Levantamento proprio a partir dos boletins publicos da CEAGESP; nao e publicacao oficial.",
- "atualizado_em": "2026-12-04T23:49:42-03:00",
+ "atualizado_em": "2026-12-08T01:10:45-03:00",
  "produto": "TILÁPIA",
  "produto_id": "tilapia",
- "total": 123,
+ "total": 124,
  "dados": [
   {
    "data": "2026-01-07",
@@ -992,6 +992,14 @@
    "menor": 11.35,
    "comum": 11.83,
    "maior": 12.31
+  },
+  {
+   "data": "2026-12-07",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 11.11,
+   "comum": 11.62,
+   "maior": 12.12
   }
  ]
 }

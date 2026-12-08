@@ -546,3 +546,9 @@ data,produto,produto_id,classificacao,unidade,menor,comum,maior
 "2026-12-04","PINTADO","pintado","-","KG",26.00,27.00,28.00
 "2026-12-04","TAMBAQUI","tambaqui","-","KG",13.26,14.22,15.19
 "2026-12-04","TILÁPIA","tilapia","-","KG",11.35,11.83,12.31
+"2026-12-07","FILE DE TILAPIA","file-de-tilapia","-","KG",41.80,42.61,43.45
+"2026-12-07","PANGASIUS","pangasius","-","KG",9.00,9.50,10.00
+"2026-12-07","PINTADO","pintado","-","KG",25.00,26.00,26.75
+"2026-12-07","TAMBAQUI","tambaqui","-","KG",12.50,13.17,14.00
+"2026-12-07","TILÁPIA","tilapia","-","KG",11.11,11.62,12.12
+"2026-12-07","TRUTA","truta","-","KG",37.00,38.00,39.00

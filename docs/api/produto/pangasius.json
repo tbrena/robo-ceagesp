@@ -4,10 +4,10 @@
  "categoria": "PESCADOS",
  "moeda": "BRL",
  "observacao": "Precos de venda no atacado, em R$ por unidade indicada. 'comum' e o valor mais praticado. Levantamento proprio a partir dos boletins publicos da CEAGESP; nao e publicacao oficial.",
- "atualizado_em": "2026-12-04T23:49:42-03:00",
+ "atualizado_em": "2026-12-08T01:10:45-03:00",
  "produto": "PANGASIUS",
  "produto_id": "pangasius",
- "total": 49,
+ "total": 50,
  "dados": [
   {
    "data": "2026-01-07",
@@ -400,6 +400,14 @@
    "menor": 10.0,
    "comum": 11.0,
    "maior": 12.0
+  },
+  {
+   "data": "2026-12-07",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 9.0,
+   "comum": 9.5,
+   "maior": 10.0
   }
  ]
 }
