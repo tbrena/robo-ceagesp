@@ -4,8 +4,8 @@
  "categoria": "PESCADOS",
  "moeda": "BRL",
  "observacao": "Precos de venda no atacado, em R$ por unidade indicada. 'comum' e o valor mais praticado. Levantamento proprio a partir dos boletins publicos da CEAGESP; nao e publicacao oficial.",
- "atualizado_em": "2026-12-08T01:10:45-03:00",
- "total": 553,
+ "atualizado_em": "2026-12-10T06:17:42-03:00",
+ "total": 557,
  "dados": [
   {
    "data": "2026-01-07",
@@ -5536,6 +5536,46 @@
    "menor": 37.0,
    "comum": 38.0,
    "maior": 39.0
+  },
+  {
+   "data": "2026-12-09",
+   "produto": "FILE DE TILAPIA",
+   "produto_id": "file-de-tilapia",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 41.78,
+   "comum": 42.43,
+   "maior": 43.07
+  },
+  {
+   "data": "2026-12-09",
+   "produto": "PINTADO",
+   "produto_id": "pintado",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 26.0,
+   "comum": 27.0,
+   "maior": 28.0
+  },
+  {
+   "data": "2026-12-09",
+   "produto": "TAMBAQUI",
+   "produto_id": "tambaqui",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 12.4,
+   "comum": 13.2,
+   "maior": 14.0
+  },
+  {
+   "data": "2026-12-09",
+   "produto": "TILÁPIA",
+   "produto_id": "tilapia",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 11.07,
+   "comum": 11.56,
+   "maior": 12.05
   }
  ]
 }
