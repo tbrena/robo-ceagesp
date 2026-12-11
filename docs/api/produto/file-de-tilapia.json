@@ -4,10 +4,10 @@
  "categoria": "PESCADOS",
  "moeda": "BRL",
  "observacao": "Precos de venda no atacado, em R$ por unidade indicada. 'comum' e o valor mais praticado. Levantamento proprio a partir dos boletins publicos da CEAGESP; nao e publicacao oficial.",
- "atualizado_em": "2026-12-10T06:17:42-03:00",
+ "atualizado_em": "2026-12-11T20:06:54-03:00",
  "produto": "FILE DE TILAPIA",
  "produto_id": "file-de-tilapia",
- "total": 125,
+ "total": 126,
  "dados": [
   {
    "data": "2026-01-07",
@@ -1008,6 +1008,14 @@
    "menor": 41.78,
    "comum": 42.43,
    "maior": 43.07
+  },
+  {
+   "data": "2026-12-11",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 41.02,
+   "comum": 41.63,
+   "maior": 42.25
   }
  ]
 }
