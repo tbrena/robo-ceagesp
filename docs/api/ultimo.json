@@ -4,25 +4,25 @@
  "categoria": "PESCADOS",
  "moeda": "BRL",
  "observacao": "Precos de venda no atacado, em R$ por unidade indicada. 'comum' e o valor mais praticado. Levantamento proprio a partir dos boletins publicos da CEAGESP; nao e publicacao oficial.",
- "atualizado_em": "2026-12-11T20:06:54-03:00",
- "data": "2026-12-11",
- "data_anterior": "2026-12-09",
- "total": 5,
+ "atualizado_em": "2026-12-15T08:54:46-03:00",
+ "data": "2026-12-14",
+ "data_anterior": "2026-12-11",
+ "total": 6,
  "dados": [
   {
-   "data": "2026-12-11",
+   "data": "2026-12-14",
    "produto": "FILE DE TILAPIA",
    "produto_id": "file-de-tilapia",
    "classificacao": "-",
    "unidade": "KG",
-   "menor": 41.02,
-   "comum": 41.63,
-   "maior": 42.25,
-   "variacao_percentual": -1.89,
-   "comum_anterior": 42.43
+   "menor": 40.5,
+   "comum": 41.08,
+   "maior": 41.64,
+   "variacao_percentual": -1.32,
+   "comum_anterior": 41.63
   },
   {
-   "data": "2026-12-11",
+   "data": "2026-12-14",
    "produto": "PANGASIUS",
    "produto_id": "pangasius",
    "classificacao": "-",
@@ -30,44 +30,56 @@
    "menor": 9.0,
    "comum": 9.5,
    "maior": 10.0,
-   "variacao_percentual": null,
-   "comum_anterior": null
+   "variacao_percentual": 0.0,
+   "comum_anterior": 9.5
   },
   {
-   "data": "2026-12-11",
+   "data": "2026-12-14",
    "produto": "PINTADO",
    "produto_id": "pintado",
    "classificacao": "-",
    "unidade": "KG",
-   "menor": 24.75,
-   "comum": 25.75,
+   "menor": 25.17,
+   "comum": 25.96,
    "maior": 26.75,
-   "variacao_percentual": -4.63,
-   "comum_anterior": 27.0
+   "variacao_percentual": 0.82,
+   "comum_anterior": 25.75
   },
   {
-   "data": "2026-12-11",
+   "data": "2026-12-14",
    "produto": "TAMBAQUI",
    "produto_id": "tambaqui",
    "classificacao": "-",
    "unidade": "KG",
-   "menor": 11.99,
-   "comum": 12.72,
-   "maior": 13.45,
-   "variacao_percentual": -3.64,
-   "comum_anterior": 13.2
+   "menor": 11.63,
+   "comum": 12.37,
+   "maior": 13.13,
+   "variacao_percentual": -2.75,
+   "comum_anterior": 12.72
   },
   {
-   "data": "2026-12-11",
+   "data": "2026-12-14",
    "produto": "TILÁPIA",
    "produto_id": "tilapia",
    "classificacao": "-",
    "unidade": "KG",
-   "menor": 11.02,
-   "comum": 11.56,
-   "maior": 12.09,
-   "variacao_percentual": 0.0,
+   "menor": 11.17,
+   "comum": 11.67,
+   "maior": 12.15,
+   "variacao_percentual": 0.95,
    "comum_anterior": 11.56
+  },
+  {
+   "data": "2026-12-14",
+   "produto": "TRUTA",
+   "produto_id": "truta",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 36.0,
+   "comum": 37.0,
+   "maior": 38.0,
+   "variacao_percentual": null,
+   "comum_anterior": null
   }
  ]
 }

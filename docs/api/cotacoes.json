@@ -4,8 +4,8 @@
  "categoria": "PESCADOS",
  "moeda": "BRL",
  "observacao": "Precos de venda no atacado, em R$ por unidade indicada. 'comum' e o valor mais praticado. Levantamento proprio a partir dos boletins publicos da CEAGESP; nao e publicacao oficial.",
- "atualizado_em": "2026-12-11T20:06:54-03:00",
- "total": 562,
+ "atualizado_em": "2026-12-15T08:54:46-03:00",
+ "total": 568,
  "dados": [
   {
    "data": "2026-01-07",
@@ -5626,6 +5626,66 @@
    "menor": 11.02,
    "comum": 11.56,
    "maior": 12.09
+  },
+  {
+   "data": "2026-12-14",
+   "produto": "FILE DE TILAPIA",
+   "produto_id": "file-de-tilapia",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 40.5,
+   "comum": 41.08,
+   "maior": 41.64
+  },
+  {
+   "data": "2026-12-14",
+   "produto": "PANGASIUS",
+   "produto_id": "pangasius",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 9.0,
+   "comum": 9.5,
+   "maior": 10.0
+  },
+  {
+   "data": "2026-12-14",
+   "produto": "PINTADO",
+   "produto_id": "pintado",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 25.17,
+   "comum": 25.96,
+   "maior": 26.75
+  },
+  {
+   "data": "2026-12-14",
+   "produto": "TAMBAQUI",
+   "produto_id": "tambaqui",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 11.63,
+   "comum": 12.37,
+   "maior": 13.13
+  },
+  {
+   "data": "2026-12-14",
+   "produto": "TILÁPIA",
+   "produto_id": "tilapia",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 11.17,
+   "comum": 11.67,
+   "maior": 12.15
+  },
+  {
+   "data": "2026-12-14",
+   "produto": "TRUTA",
+   "produto_id": "truta",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 36.0,
+   "comum": 37.0,
+   "maior": 38.0
   }
  ]
 }
