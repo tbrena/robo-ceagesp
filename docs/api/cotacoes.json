@@ -4,8 +4,8 @@
  "categoria": "PESCADOS",
  "moeda": "BRL",
  "observacao": "Precos de venda no atacado, em R$ por unidade indicada. 'comum' e o valor mais praticado. Levantamento proprio a partir dos boletins publicos da CEAGESP; nao e publicacao oficial.",
- "atualizado_em": "2026-12-15T08:54:46-03:00",
- "total": 568,
+ "atualizado_em": "2026-12-16T20:53:47-03:00",
+ "total": 571,
  "dados": [
   {
    "data": "2026-01-07",
@@ -5679,6 +5679,36 @@
   },
   {
    "data": "2026-12-14",
+   "produto": "TRUTA",
+   "produto_id": "truta",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 36.0,
+   "comum": 37.0,
+   "maior": 38.0
+  },
+  {
+   "data": "2026-12-16",
+   "produto": "FILE DE TILAPIA",
+   "produto_id": "file-de-tilapia",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 40.7,
+   "comum": 41.22,
+   "maior": 41.76
+  },
+  {
+   "data": "2026-12-16",
+   "produto": "TILÁPIA",
+   "produto_id": "tilapia",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 11.14,
+   "comum": 11.62,
+   "maior": 12.1
+  },
+  {
+   "data": "2026-12-16",
    "produto": "TRUTA",
    "produto_id": "truta",
    "classificacao": "-",

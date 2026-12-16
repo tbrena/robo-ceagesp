@@ -567,3 +567,6 @@ data,produto,produto_id,classificacao,unidade,menor,comum,maior
 "2026-12-14","TAMBAQUI","tambaqui","-","KG",11.63,12.37,13.13
 "2026-12-14","TILÁPIA","tilapia","-","KG",11.17,11.67,12.15
 "2026-12-14","TRUTA","truta","-","KG",36.00,37.00,38.00
+"2026-12-16","FILE DE TILAPIA","file-de-tilapia","-","KG",40.70,41.22,41.76
+"2026-12-16","TILÁPIA","tilapia","-","KG",11.14,11.62,12.10
+"2026-12-16","TRUTA","truta","-","KG",36.00,37.00,38.00
