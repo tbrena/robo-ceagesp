@@ -4,10 +4,10 @@
  "categoria": "PESCADOS",
  "moeda": "BRL",
  "observacao": "Precos de venda no atacado, em R$ por unidade indicada. 'comum' e o valor mais praticado. Levantamento proprio a partir dos boletins publicos da CEAGESP; nao e publicacao oficial.",
- "atualizado_em": "2026-12-16T20:53:47-03:00",
+ "atualizado_em": "2026-12-18T18:45:50-03:00",
  "produto": "TRUTA",
  "produto_id": "truta",
- "total": 101,
+ "total": 102,
  "dados": [
   {
    "data": "2026-01-07",
@@ -811,6 +811,14 @@
   },
   {
    "data": "2026-12-16",
+   "classificacao": "-",
+   "unidade": "KG",
+   "menor": 36.0,
+   "comum": 37.0,
+   "maior": 38.0
+  },
+  {
+   "data": "2026-12-18",
    "classificacao": "-",
    "unidade": "KG",
    "menor": 36.0,
